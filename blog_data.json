@@ -1,0 +1,143 @@
+[
+{
+    "model": "app_blog.category",
+    "pk": 1,
+    "fields": {
+        "category": "Travel",
+        "slug": "travel"
+    }
+},
+{
+    "model": "app_blog.category",
+    "pk": 2,
+    "fields": {
+        "category": "Technology",
+        "slug": "technology"
+    }
+},
+{
+    "model": "app_blog.category",
+    "pk": 3,
+    "fields": {
+        "category": "Education",
+        "slug": "education"
+    }
+},
+{
+    "model": "app_blog.article",
+    "pk": 1,
+    "fields": {
+        "title": "Travel to Paris",
+        "description": "Париж - одне з найкрасивіших міст Європи, яке приваблює туристів своєю архітектурою, культурою та історією. Особливо популярними місцями є Ейфелева вежа, Лувр та Монмартр.",
+        "pub_date": "2026-11-26T16:07:05Z",
+        "slug": "travel-to-paris",
+        "main_page": true,
+        "category": 1
+    }
+},
+{
+    "model": "app_blog.article",
+    "pk": 2,
+    "fields": {
+        "title": "Discover Italy",
+        "description": "Італія відома своєю багатою історією, мальовничими містами, культурою та традиційною кухнею. Особливо цікавими для туристів є Рим, Венеція та Флоренція.",
+        "pub_date": "2026-11-26T16:11:42Z",
+        "slug": "discover-italy",
+        "main_page": true,
+        "category": 1
+    }
+},
+{
+    "model": "app_blog.article",
+    "pk": 3,
+    "fields": {
+        "title": "Artificial Intelligence",
+        "description": "Штучний інтелект є одним із перспективних напрямів розвитку сучасних технологій. Його використовують в освіті, медицині та програмуванні.",
+        "pub_date": "2026-11-26T16:13:17Z",
+        "slug": "artificial-intelligence",
+        "main_page": true,
+        "category": 2
+    }
+},
+{
+    "model": "app_blog.article",
+    "pk": 4,
+    "fields": {
+        "title": "Future of Programming",
+        "description": "Програмування відіграє важливу роль у цифровому світі. Сучасні технології дозволяють створювати інноваційні вебзастосунки та автоматизувати складні процеси.",
+        "pub_date": "2026-11-26T16:17:21Z",
+        "slug": "future-of-programming",
+        "main_page": false,
+        "category": 2
+    }
+},
+{
+    "model": "app_blog.article",
+    "pk": 5,
+    "fields": {
+        "title": "Learning English",
+        "description": "Вивчення англійської мови відкриває нові можливості для навчання, подорожей та професійного розвитку. Регулярна практика допомагає покращити мовні навички.",
+        "pub_date": "2026-11-26T16:18:03Z",
+        "slug": "learning-english",
+        "main_page": true,
+        "category": 3
+    }
+},
+{
+    "model": "app_blog.article",
+    "pk": 6,
+    "fields": {
+        "title": "Online Learning",
+        "description": "Онлайн-навчання дозволяє отримувати нові знання незалежно від місця перебування. Цифрові платформи роблять освітній процес доступнішим та гнучкішим.",
+        "pub_date": "2026-11-26T16:20:26Z",
+        "slug": "online-learning",
+        "main_page": false,
+        "category": 3
+    }
+},
+{
+    "model": "app_blog.articleimage",
+    "pk": 1,
+    "fields": {
+        "article": 1,
+        "image": "photos/Best-Things-To-Do-In-Paris-France-7.jpg",
+        "title": "Travel to Paris"
+    }
+},
+{
+    "model": "app_blog.articleimage",
+    "pk": 2,
+    "fields": {
+        "article": 2,
+        "image": "photos/07-how-italian-flag-was-born.jpeg",
+        "title": "Italy"
+    }
+},
+{
+    "model": "app_blog.articleimage",
+    "pk": 3,
+    "fields": {
+        "article": 3,
+        "image": "photos/iStock-2164746643-1068x610.jpg",
+        "title": "AI"
+    }
+},
+{
+    "model": "app_blog.articleimage",
+    "pk": 4,
+    "fields": {
+        "article": 5,
+        "image": "photos/caa060e9d090a761b399310670dba684.jpg",
+        "title": "English"
+    }
+},
+{
+    "model": "app_blog.articleimage",
+    "pk": 6,
+    "fields": {
+        "article": 2,
+        "image": "photos/081525-Italy-Unwritten-Rules-GettyImages-1341229201.webp",
+        "title": "Italy"
+    }
+}
+]
